@@ -1,4 +1,3 @@
-ABE
+ABC
 DEF
 GHJ
-LMN
